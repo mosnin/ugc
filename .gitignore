@@ -43,3 +43,6 @@ next-env.d.ts
 
 # Agent worktrees (ephemeral, created by Claude Code background agents)
 .claude/worktrees/
+
+# Clerk keyless mode
+.clerk/
